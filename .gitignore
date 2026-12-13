@@ -1,0 +1,11 @@
+/output.csv
+/code.zip
+/chat_transcript.zip
+/agent-trace/
+/agent-trace.zip
+/log.txt
+/code/build/
+/code/evaluation/agent_traces.jsonl
+/code/lib/sqlite-jdbc-*.jar
+/submission-stage/
+/.code.zip.previous
